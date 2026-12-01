@@ -2,5 +2,6 @@ mkdocs
 mkdocs-git-authors-plugin
 mkdocs-git-revision-date-localized-plugin
 mkdocs-material
+mkdocs-print-site-plugin
 mkdocs_puml
 pymdown-extensions
